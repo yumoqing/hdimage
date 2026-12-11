@@ -1,4 +1,3 @@
-debug('params_keys=%s' % sorted(params_kw.keys()))
 prompt = params_kw.prompt
 try:
 	b64imgs = await hd_image.generate(prompt, num_inference_steps=20)
